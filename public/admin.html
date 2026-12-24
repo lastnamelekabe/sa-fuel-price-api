@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fuel Price Admin</title><link rel="stylesheet" href="/style.css">
+<h1>Admin</h1><p><a href="/">Dashboard</a></p>
+<input id="key" type="password" placeholder="API key">
+<form id="form">
+  <select name="fuel_type"><option>ulp93</option><option>ulp95</option><option>diesel50</option><option>diesel500</option><option>paraffin</option></select>
+  <select name="region"><option>inland</option><option>coastal</option></select>
+  <input name="price_cents" type="number" step="0.01" min="0.01" placeholder="cents per litre" required>
+  <input name="effective_date" type="date" required>
+  <button>Save</button> <button type="reset">Clear</button>
+</form>
+<p id="msg"></p><div class="scroll"><table><tbody id="rows"></tbody></table></div>
+<script src="/admin.js"></script>
